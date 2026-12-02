@@ -193,10 +193,11 @@
         Hello! I'm:
         <p><h1>
           <input type="file" accept="image/*" (change)="onFileUpload($event)">
-          <button (click)="onUploadClick()">ffff</button>
-          @if (hasImage) {
+          <!-- <button (click)="onUploadClick()">ffff</button> -->
+          @if (imagePreview()) {
+            <!-- <button (click)="onUploadClick()">ffff22222</button> -->
             <div>
-              <img [src]="imagePreview" alt="Uploaded preview" style="max-width: 300px; margin-top: 10px;" />
+              <img [src]="imagePreview()" alt="Uploaded preview" style="max-width: 300px; margin-top: 10px;" />
             </div>
           }
         </h1>
