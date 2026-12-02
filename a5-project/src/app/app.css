@@ -1,0 +1,172 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#about-me-photo {
+    border-style: solid;
+    border-radius: 9999px;
+    border-color: rgb(18, 18, 18);
+    border-width: 0em;
+    width: 0em;
+}
+
+#about-me-table {
+    width: 100%;
+}
+
+#about-me-text-size {
+    font-size: 24px;
+}
+
+main {
+    /*Fallback if gradient doesn't load*/
+    background-color: #9887c0; 
+    
+    background-image: linear-gradient(0deg, #9887c0 0%, #9887c0 35%, #a3cce7 100%);
+    
+    min-height: 100vh;
+    /* border-left: 10px solid rgb(255, 255, 255);
+    border-right: 10px solid rgb(255, 255, 255);
+    border-bottom: 10px solid rgb(255, 255, 255); */
+    
+    font-family: "Barlow Condensed", Arial, sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1 {
+    text-align: center;
+    font-size: 38px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 28px;
+}
+
+td {
+	padding: 1em;
+}
+
+a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.projects-photo {
+    border-style: solid;
+    border-color: rgb(18, 18, 18);
+    border-width: 0.1em;
+    margin-top: 2em;
+    margin-bottom: 2em;
+    width: 25em;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.description-text-size {
+    font-size: 22px;
+}
+
+.navigation-bar {
+    background-color: white;
+    color: black;
+    font-family: Impact;
+    padding-left: 1em;
+    padding-top: 0em;
+    height: 3.25em;
+    font-size: 24px;
+}
+
+.about-me-box {
+    margin-top: 2em;
+    margin-left: 10%;
+    margin-right: 10%;
+
+    padding-top: 2em;
+    padding-left: 2em;
+    padding-right: 2em;
+    border: 20px solid rgb(255, 255, 255);
+    clip-path: inset(20px 20px 0px 20px round 10px);
+    
+    background-color: rgb(255, 255, 255);
+}
+
+.box-container {
+    display: flex;         
+    gap: 15px;             
+    justify-content: center;
+    flex-direction: column;
+}
+
+.box {
+    background-color: #3498db;
+
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px; 
+
+    border: 20px solid rgb(255, 255, 255);
+    clip-path: inset(20px 20px 0px 20px round 10px);
+    background-color: rgb(255, 255, 255);
+}
+
+.shadow-wrapper
+{
+    filter: drop-shadow(0px 0px 6px rgb(31, 31, 36));
+}   
+
+@media (min-width: 1000px)
+{
+    .box-container {
+        flex-direction: row;
+    }
+    .box {
+        width: 20em;
+    }
+
+    .projects-photo {
+        width: 15em;
+    }
+
+    #about-me-photo {
+        width: 15em;
+        border-color: rgb(0,0,0,1);
+        border-width: 0.1em;
+    }
+}
+
+@media (min-width: 1500px) {
+    .box {
+        width: 30em;
+    }
+
+    h1 {
+        font-size: 56px;
+    }
+    
+    h2 {
+        font-size: 36px;
+    }
+
+    .description-text-size {
+        font-size: 26px;
+    }
+
+    .projects-photo {
+        width: 25em;
+    }
+
+    #about-me-text-size {
+        font-size: 36px;
+    }
+
+    #about-me-photo {
+        width: 20em;
+    }
+}
+
