@@ -192,11 +192,17 @@
       <div class="text-center description-text-size">
         Hello! I'm:
         <p><h1>
-          Leah O'Neil
+          <input type="file" accept="image/*" (change)="onFileUpload($event)">
+          <button (click)="onUploadClick()">ffff</button>
+          @if (hasImage) {
+            <div>
+              <img [src]="imagePreview" alt="Uploaded preview" style="max-width: 300px; margin-top: 10px;" />
+            </div>
+          }
         </h1>
       </div>
 
-      <table id="about-me-table">
+      <!-- <table id="about-me-table">
         <tr>
           <td>
             <div class="text-center" id="about-me-text-size">
@@ -204,7 +210,7 @@
             </div>
           </td>
         </tr>
-      </table>
+      </table> -->
 
     </div>
   </div>
