@@ -193,16 +193,18 @@
         Hello! I'm:
         <p><h1>
           <input type="file" accept="image/*" (change)="onFileUpload($event)">
-          <!-- <button (click)="onUploadClick()">ffff</button> -->
+
           @if (imagePreview()) {
-            <!-- <button (click)="onUploadClick()">ffff22222</button> -->
             <div>
-              <!-- <img [src]="imagePreview()" alt="Uploaded preview" style="max-width: 300px; margin-top: 10px;" /> -->
-              <!-- <div class="example-box" cdkDrag> -->
-                <img [src]="imagePreview()" class="example-box" cdkDrag alt="Uploaded preview" style="max-width: 300px; margin-top: 0px;" />
-              <!-- </div> -->
+              <img [src]="imagePreview()" class="example-box" cdkDrag alt="Uploaded preview" style="max-width: 300px; margin-top: 0px;" />
             </div>
           }
+
+          <div cdkDropList class="example-list" (cdkDropListDropped)="drop($event)">
+            @for (movie of movies; track movie) {
+              <div class="example-box" cdkDrag>{{movie}}</div>
+            }
+          </div>
         </h1>
       </div>
 
