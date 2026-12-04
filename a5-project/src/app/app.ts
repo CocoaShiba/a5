@@ -14,7 +14,7 @@ import { TierHeader } from '../app/tier-header/tier-header';
 export class App {
   protected readonly title = signal('a5-project');
 
-	allowedTypes = ['image/png', 'image/jpeg', 'image/gif'];
+	allowedTypes = ['image/png', 'image/jpeg', 'image/jpg', 'image/gif'];
 
   grid = signal<string[][]>([[]]);
 
