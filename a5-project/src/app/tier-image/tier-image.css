@@ -10,6 +10,8 @@
   /* justify-content: space-between; */
   /* box-sizing: border-box; */
   cursor: move;
+  height: 100px;
+  width: 100px;
   /* background: rgb(212, 0, 0); */
   /* font-size: 14px; */
   /* font-family: sans-serif; */
@@ -17,10 +19,11 @@
 
 
 .thing {
-    display: flex;
+display: flex;
   align-items: center;
-  margin-top: 0;       /* Eliminates uncollapsed top margin */
-  margin-bottom: 0;    /* Eliminates uncollapsed bottom margin */
-  height: 100px;        /* Replace with your item's exact desired height */
+  margin-top: 0;       
+  margin-bottom: 0;     
+  height: 100px;        
+  width: 100px;
   box-sizing: border-box;
 }
