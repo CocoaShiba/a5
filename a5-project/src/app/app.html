@@ -213,7 +213,7 @@
                 </colgroup>
                 <tr>
                   <th>              
-                    <div cdkDropList [cdkDropListData]="row" cdkDropListAutoScrollDisabled cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+                    <div cdkDropList [cdkDropListData]="row" cdkDropListAutoScrollDisabled cdkDropListOrientation="horizontal" class="tier-bar" (cdkDropListDropped)="drop($event)">
                     <app-tier-header></app-tier-header>
                     @for (image of row; track image)
                     {
@@ -227,7 +227,7 @@
             }
           }
 
-          <div cdkDropList [cdkDropListData]="grid()[0]" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+          <div cdkDropList [cdkDropListData]="grid()[0]" cdkDropListOrientation="horizontal" class="untiered-bar" (cdkDropListDropped)="drop($event)">
             @for (image of grid()[0]; track image)
             {
               <app-tier-image [imagePreview]="image"></app-tier-image>
