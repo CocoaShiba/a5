@@ -89,6 +89,7 @@ input[type="file"]::file-selector-button {
   border: solid 0px #fafafa;
   min-height: 100px;
   /* max-height: 100px; */
+  align-items: center;
   display: flex;
   flex-wrap: wrap;
   /* flex-direction: row; */

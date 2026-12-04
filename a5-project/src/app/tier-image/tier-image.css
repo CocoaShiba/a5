@@ -15,8 +15,12 @@
   /* font-family: sans-serif; */
 }
 
-.example-box2 {
 
-  flex: 0 0  auto; /* Prevents items from squishing together */
-
+.thing {
+    display: flex;
+  align-items: center;
+  margin-top: 0;       /* Eliminates uncollapsed top margin */
+  margin-bottom: 0;    /* Eliminates uncollapsed bottom margin */
+  height: 100px;        /* Replace with your item's exact desired height */
+  box-sizing: border-box;
 }
