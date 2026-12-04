@@ -87,8 +87,8 @@ input[type="file"]::file-selector-button {
   max-width: 100%;
   height:40px;
   border: solid 0px #fafafa;
-  min-height: 50px;
-  max-height: 50px;
+  min-height: 100px;
+  max-height: 100px;
   display: flex;
   /* flex-direction: row; */
   background: rgb(20, 19, 19);
@@ -227,21 +227,20 @@ a {
     }
 } */
 
-@media (min-width: 700px) {
+/* @media (min-width: 700px) {
     .tier-bar {
-    /* width: 500px; */
+
     max-width: 100%;
     height:40px;
     border: solid 0px #fafafa;
     min-height: 100px;
     max-height:100px;
     display: flex;
-    /* flex-direction: row; */
     background: rgb(20, 19, 19);
     border-radius: 10px;
     gap: 0px;
     overflow: hidden;
     margin-top:3px;
     }
-}
+} */
 
