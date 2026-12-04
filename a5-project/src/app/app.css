@@ -10,7 +10,34 @@
   gap: 15px;
 } */
 
-.example-box {
+.buttons {
+    background-color: #9887c0;
+}
+
+input[type="file"] {
+  font-family: system-ui, sans-serif;
+  color: #4b5563;
+  background-color: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 6px;
+  width: 100%;
+  max-width: 350px;
+}
+
+input[type="file"]::file-selector-button {
+  background-color: #4f3a53;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 14px;
+  margin-right: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* .example-box {
   padding: 5px 2.5px;
   border-bottom: solid 1px #ccc;
   color: rgba(0, 0, 0, 0.87);
@@ -23,42 +50,42 @@
   background: white;
   font-size: 14px;
   font-family: sans-serif;
-}
+} */
 
 .example-list {
   /* width: 500px; */
   max-width: 100%;
-  border: solid 2px #611818;
-  min-height: 60px;
+  border: solid 1px #fafafa;
+  min-height: 102px;
   display: flex;
-  flex-direction: row;
-  background: white;
-  border-radius: 4px;
+  /* flex-direction: row; */
+  background: rgb(20, 19, 19);
+  border-radius: 10px;
   gap: 0px;
   overflow: hidden;
 }
 
-#about-me-photo {
+/* #about-me-photo {
     border-style: solid;
     border-radius: 9999px;
     border-color: rgb(18, 18, 18);
     border-width: 0em;
     width: 0em;
-}
+} */
 
-#about-me-table {
+/* #about-me-table {
     width: 100%;
 }
 
 #about-me-text-size {
     font-size: 24px;
-}
+} */
 
 main {
     /*Fallback if gradient doesn't load*/
     background-color: #9887c0; 
     
-    background-image: linear-gradient(0deg, #9887c0 0%, #9887c0 35%, #a3cce7 100%);
+    background-image: linear-gradient(0deg, #34303a 0%, #1b1b25 35%, #0e0f0f 100%);
     
     min-height: 100vh;
     /* border-left: 10px solid rgb(255, 255, 255);
@@ -75,38 +102,38 @@ h1 {
     font-size: 38px;
 }
 
-h2 {
+/* h2 {
     text-align: center;
     font-size: 28px;
-}
+} */
 
-td {
+/* td {
 	padding: 1em;
 }
 
 a {
     text-decoration: none;
     color: #000000;
-}
+} */
 
-.projects-photo {
+/* .projects-photo {
     border-style: solid;
     border-color: rgb(18, 18, 18);
     border-width: 0.1em;
     margin-top: 2em;
     margin-bottom: 2em;
     width: 25em;
-}
+} */
 
-.text-center {
+/* .text-center {
     text-align: center;
 }
 
 .description-text-size {
     font-size: 22px;
-}
+} */
 
-.navigation-bar {
+/* .navigation-bar {
     background-color: white;
     color: black;
     font-family: Impact;
@@ -114,7 +141,7 @@ a {
     padding-top: 0em;
     height: 3.25em;
     font-size: 24px;
-}
+} */
 
 .about-me-box {
     margin-top: 2em;
@@ -130,13 +157,7 @@ a {
     background-color: rgb(255, 255, 255);
 }
 
-.box-container {
-    display: flex;         
-    gap: 15px;             
-    justify-content: center;
-    flex-direction: column;
-}
-
+/* 
 .box {
     background-color: #3498db;
 
@@ -202,5 +223,5 @@ a {
     #about-me-photo {
         width: 20em;
     }
-}
+}*/
 

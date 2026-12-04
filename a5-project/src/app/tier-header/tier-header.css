@@ -1,5 +1,5 @@
 .example-box {
-  padding: 8px 5px;
+  padding: 2px 2.5px;
   border-bottom: solid 1px #ccc;
   color: rgba(0, 0, 0, 0.87);
   display: flex;
@@ -22,5 +22,5 @@
   text-align: center;
   text-fit: shrink 50%;
   border-color: rgba(233, 150, 122, 0);
-  background-color: bisque;
+  background-color: rgb(27, 26, 24);
 }
