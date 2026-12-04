@@ -13,10 +13,15 @@ import { TierImage } from '../app/tier-image/tier-image';
 export class App {
   protected readonly title = signal('a5-project');
 
-	tier1:string[] = [];
-  tier1Signal = signal<string[]>([]);
+	// tiers:[] = [];
 
-  imagePreview = signal<string | ArrayBuffer | null>(null);
+  grid = signal<string[][]>([]);
+
+  // tier1Signal = signal<string[]>([]);
+
+  // tier2Signal = signal<string[]>([]);
+
+  // imagePreview = signal<string | ArrayBuffer | null>(null);
 
   constructor() {}
 
@@ -36,8 +41,9 @@ export class App {
     'n',
   ];
 
-  onFileUpload(event: Event) 
-  {
+  onFileUpload(event: Event) {
+    this.addNewTier();
+
     const input = event.target as HTMLInputElement;
 
     if (input.files && input.files[0]) {
@@ -48,7 +54,14 @@ export class App {
       reader.onload = () => {
         if (typeof reader.result === 'string') {
           //this.tier1.push(reader.result);
-          this.tier1Signal.update(current => [...current, reader.result as string]);
+          // this.tier1Signal.update(current => [...current, reader.result as string]);
+          
+          this.grid.update((rows) =>
+            rows.map((row, index) => 
+              index === 0 ? [...row, reader.result as string] : row
+            )
+          );
+  
           // console.log(reader.result as string);
         }
         // this.tier1[this.tier1.length-1].imagePreview = reader.result;
@@ -62,6 +75,7 @@ export class App {
       // Convert the file to a Base64 Data URL
       reader.readAsDataURL(file);
     }
+  
   }
 
   drop(event: CdkDragDrop<string[]>) {
@@ -75,5 +89,10 @@ export class App {
         event.currentIndex,
       );
     }
+  }
+
+  addNewTier() {
+    console.log("HEE");
+    this.grid.update(rows => [...rows, []]);
   }
 }

@@ -200,32 +200,30 @@
             </div>
           } -->
 
-          <div cdkDropList [cdkDropListData]="movies" #listOne="cdkDropList" [cdkDropListConnectedTo]="[listTwo]" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
-            @for (movie of movies; track movie) {
-            
-              <div class="example-box" cdkDrag>{{movie}}</div>
-              <!-- <img [src]="imagePreview()" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" /> -->
+        <div cdkDropListGroup class="board">
+          @for (row of grid(); track row; let idx = $index)
+          {
+            <div cdkDropList [cdkDropListData]="row" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+              {{idx}}
+              @for (image of row; track image) {
+              
+              <app-tier-image [imagePreview]="image"></app-tier-image>
+                <!-- <div class="example-box" cdkDrag>{{movie}}</div> -->
+                <!-- <img [src]="{{image.imagePreview()}}" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" /> -->
 
-            }
-          </div>
+              } 
+            </div>
+          }
+        </div>
 
-          <div cdkDropList [cdkDropListData]="movies2" #listTwo="cdkDropList" [cdkDropListConnectedTo]="[listOne]" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
-            @for (movie of movies2; track movie) {
-            
-              <!-- <div class="example-box" cdkDrag>{{movie}}</div> -->
-              <img [src]="imagePreview()" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" />
-
-            }
-          </div>
-
-          <div cdkDropList [cdkDropListData]="tier1Signal()" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
-            @for (image of tier1Signal(); track image) {
+          <!-- <div cdkDropList [cdkDropListData]="tier2Signal()" #listTwo="cdkDropList" [cdkDropListConnectedTo]="[listOne]" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+            @for (image of tier2Signal(); track image) {
             <app-tier-image [imagePreview]="image"></app-tier-image>
-              <!-- <div class="example-box" cdkDrag>{{movie}}</div> -->
+              <div class="example-box" cdkDrag>{{movie}}</div> -->
               <!-- <img [src]="{{image.imagePreview()}}" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" /> -->
 
-            }
-          </div>
+            
+          <!-- </div> -->
 
         </h1>
       </div>
