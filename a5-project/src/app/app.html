@@ -40,7 +40,7 @@
             }
           }
 
-          <div cdkDropList [cdkDropListData]="grid()[0]" cdkDropListOrientation="horizontal" class="untiered-bar" (cdkDropListDropped)="drop($event)">
+          <div cdkDropList [cdkDropListData]="grid()[0]" cdkDropListAutoScrollDisabled cdkDropListOrientation="mixed" class="untiered-bar" (cdkDropListDropped)="drop($event)">
             @for (image of grid()[0]; track image)
             {
               <app-tier-image [imagePreview]="image"></app-tier-image>
