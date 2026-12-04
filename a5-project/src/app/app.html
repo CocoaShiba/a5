@@ -199,21 +199,30 @@
             </div>
           } -->
 
+
         <div cdkDropListGroup class="board">
           @for (row of grid(); track row; let idx = $index)
           {
             @if (idx > 0)
             {
-              <div cdkDropList [cdkDropListData]="row" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
-              <app-tier-header></app-tier-header>
-              @for (image of row; track image)
-              {
-                <app-tier-image [imagePreview]="image"></app-tier-image>
-                <!-- <div class="example-box" cdkDrag>{{movie}}</div> -->
-                <!-- <img [src]="{{image.imagePreview()}}" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" /> -->
-
-              } 
-            </div>
+              <table style="width: 100%; border-collapse: collapse;">
+                <colgroup>
+                  <col style="width: 95%;">
+                  <col style="width: 5%;">
+                </colgroup>
+                <tr>
+                  <th>              
+                    <div cdkDropList [cdkDropListData]="row" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+                    <app-tier-header></app-tier-header>
+                    @for (image of row; track image)
+                    {
+                      <app-tier-image [imagePreview]="image"></app-tier-image>
+                    }
+                    </div>
+                  </th>
+                  <th><button (click)="deleteRow(idx)">Delete</button></th>
+                </tr>
+              </table>
             }
           }
 
@@ -234,7 +243,8 @@
 
             
           <!-- </div> -->
-          <input type="file" accept="image/*" (change)="onFileUpload($event)"> <button (click)="addNewTier()">Add New Tier</button>
+          <input type="file" accept="image/*" (change)="onFileUpload($event)">
+          <button (click)="addNewTier()">Add New Tier</button>
         </h1>
       </div>
 

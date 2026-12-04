@@ -98,4 +98,8 @@ export class App {
   addNewTier() {
     this.grid.update(rows => [...rows, []]);
   }
+
+  deleteRow(rowIndex: number): void {
+    this.grid.update((rows) => rows.filter((_, index) => index !== rowIndex));
+  }
 }
