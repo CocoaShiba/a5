@@ -194,11 +194,11 @@
         <p><h1>
           <input type="file" accept="image/*" (change)="onFileUpload($event)">
 
-          @if (imagePreview()) {
+          <!-- @if (imagePreview()) {
             <div>
               <img [src]="imagePreview()" class="example-box" cdkDrag alt="Uploaded preview" style="max-width: 300px; margin-top: 0px;" />
             </div>
-          }
+          } -->
 
           <div cdkDropList [cdkDropListData]="movies" #listOne="cdkDropList" [cdkDropListConnectedTo]="[listTwo]" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
             @for (movie of movies; track movie) {
@@ -217,22 +217,7 @@
 
             }
           </div>
-
-          <!-- <div cdkDropList #listTwo="cdkDropList" [cdkDropListConnectedTo]="[listOne]" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
-            @for (movie of movies; track movie) {
-            <div>
-              <img [src]="imagePreview()" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" />
-            </div>
-            }
-          </div> -->
-
-          <!-- <div cdkDropList class="example-list" (cdkDropListDropped)="drop($event)">
-            @for (movie of movies; track movie) {
-              <div class="example-box" cdkDrag>{{movie}}</div>
-            }
-          </div> -->
-
-
+          
         </h1>
       </div>
 
