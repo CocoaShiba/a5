@@ -85,15 +85,17 @@ input[type="file"]::file-selector-button {
 .example-list {
   /* width: 500px; */
   max-width: 100%;
-  border: solid 1px #fafafa;
-  min-height: 102px;
+  height:40px;
+  border: solid 0px #fafafa;
+  min-height: 100px;
+  max-height:100px;
   display: flex;
   /* flex-direction: row; */
   background: rgb(20, 19, 19);
   border-radius: 10px;
   gap: 0px;
   overflow: hidden;
-  margin-top:2px;
+  margin-top:3px;
 }
 
 /* #about-me-photo {

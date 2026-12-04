@@ -1,5 +1,6 @@
 .example-box {
-  padding: 2px 2.5px;
+  /* padding: 2px 2.5px; */
+  padding-right:3px;
   border-bottom: solid 1px #ccc;
   color: rgba(0, 0, 0, 0.87);
   display: flex;
@@ -22,6 +23,8 @@
   text-align: center;
   text-fit: shrink 50%;
   border-color: rgba(29, 76, 230, 0);
+  border-width: 3px;
+  border-radius: 5px;
   color: white;
   background-color: #4f3a53;
   font-family: "Montserrat", Arial, sans-serif;
