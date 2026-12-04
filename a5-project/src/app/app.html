@@ -190,7 +190,7 @@
     <div class="about-me-box">
 
       <div class="text-center description-text-size">
-        Hello! I'm:
+        <!-- Hello! I'm: -->
         <p><h1>
           <input type="file" accept="image/*" (change)="onFileUpload($event)">
 
@@ -200,11 +200,30 @@
             </div>
           }
 
-          <div cdkDropList class="example-list" (cdkDropListDropped)="drop($event)">
+          <div cdkDropList cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+            @for (movie of movies; track movie) {
+            
+              <div class="example-box" cdkDrag>{{movie}}</div>
+              <!-- <img [src]="imagePreview()" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" /> -->
+
+            }
+          </div>
+
+          <!-- <div cdkDropList #listTwo="cdkDropList" [cdkDropListConnectedTo]="[listOne]" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+            @for (movie of movies; track movie) {
+            <div>
+              <img [src]="imagePreview()" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" />
+            </div>
+            }
+          </div> -->
+
+          <!-- <div cdkDropList class="example-list" (cdkDropListDropped)="drop($event)">
             @for (movie of movies; track movie) {
               <div class="example-box" cdkDrag>{{movie}}</div>
             }
-          </div>
+          </div> -->
+
+
         </h1>
       </div>
 
