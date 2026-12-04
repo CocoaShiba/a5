@@ -25,6 +25,21 @@
     font-family: "Montserrat", Arial, sans-serif;
 }
 
+.deleteButtons {
+    background-color: #9887c0;
+    width: 100%;
+    max-width: 50px;
+    min-width: 50px;
+    height: 48px;
+    color:white;
+    font-weight: 500;
+    background-color: #4f3a53;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+
 input[type="file"] {
   color: #4b5563;
   background-color: #f9fafb;
