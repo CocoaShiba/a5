@@ -1,15 +1,20 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, Input } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { CdkDrag, CdkDragDrop, CdkDropList, CdkDropListGroup, moveItemInArray, transferArrayItem, } from '@angular/cdk/drag-drop';
+
+import { TierImage } from '../app/tier-image/tier-image';
 
 @Component({
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
-  imports: [RouterOutlet, CdkDropListGroup, CdkDropList, CdkDrag],
+  imports: [RouterOutlet, CdkDropListGroup, CdkDropList, CdkDrag, TierImage],
 })
 export class App {
   protected readonly title = signal('a5-project');
+
+	tier1:string[] = [];
+  tier1Signal = signal<string[]>([]);
 
   imagePreview = signal<string | ArrayBuffer | null>(null);
 
@@ -23,7 +28,7 @@ export class App {
     'n',
   ];
 
-    movies2 = [
+  movies2 = [
     'E',
     'a',
     'b',
@@ -41,7 +46,17 @@ export class App {
 
       // Set the preview variable once the file is read
       reader.onload = () => {
-        this.imagePreview.set(reader.result);
+        if (typeof reader.result === 'string') {
+          //this.tier1.push(reader.result);
+          this.tier1Signal.update(current => [...current, reader.result as string]);
+          console.log(reader.result as string);
+        }
+        // this.tier1[this.tier1.length-1].imagePreview = reader.result;
+        // for (var i = 0; i < this.tier1.length; i++)
+        // {
+        //   console.log(this.tier1[i].imagePreview);
+        // }
+        //this.imagePreview.set(reader.result);
       };
 
       // Convert the file to a Base64 Data URL

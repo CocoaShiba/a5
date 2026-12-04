@@ -217,7 +217,16 @@
 
             }
           </div>
-          
+
+          <div cdkDropList cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+            @for (image of tier1Signal(); track image) {
+            <app-tier-image [imagePreview]="image"></app-tier-image>
+              <!-- <div class="example-box" cdkDrag>{{movie}}</div> -->
+              <!-- <img [src]="{{image.imagePreview()}}" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" /> -->
+
+            }
+          </div>
+
         </h1>
       </div>
 
