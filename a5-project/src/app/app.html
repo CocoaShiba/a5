@@ -200,11 +200,20 @@
             </div>
           }
 
-          <div cdkDropList cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+          <div cdkDropList [cdkDropListData]="movies" #listOne="cdkDropList" [cdkDropListConnectedTo]="[listTwo]" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
             @for (movie of movies; track movie) {
             
               <div class="example-box" cdkDrag>{{movie}}</div>
               <!-- <img [src]="imagePreview()" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" /> -->
+
+            }
+          </div>
+
+          <div cdkDropList [cdkDropListData]="movies2" #listTwo="cdkDropList" [cdkDropListConnectedTo]="[listOne]" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+            @for (movie of movies2; track movie) {
+            
+              <!-- <div class="example-box" cdkDrag>{{movie}}</div> -->
+              <img [src]="imagePreview()" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" />
 
             }
           </div>

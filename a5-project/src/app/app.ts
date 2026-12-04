@@ -23,6 +23,14 @@ export class App {
     'n',
   ];
 
+    movies2 = [
+    'E',
+    'a',
+    'b',
+    'c',
+    'n',
+  ];
+
   onFileUpload(event: Event) 
   {
     const input = event.target as HTMLInputElement;
@@ -42,6 +50,15 @@ export class App {
   }
 
   drop(event: CdkDragDrop<string[]>) {
-    moveItemInArray(this.movies, event.previousIndex, event.currentIndex);
+  if (event.previousContainer === event.container) {
+      moveItemInArray(event.container.data, event.previousIndex, event.currentIndex);
+    } else {
+      transferArrayItem(
+        event.previousContainer.data,
+        event.container.data,
+        event.previousIndex,
+        event.currentIndex,
+      );
+    }
   }
 }
