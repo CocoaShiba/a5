@@ -14,15 +14,10 @@ import { TierHeader } from '../app/tier-header/tier-header';
 export class App {
   protected readonly title = signal('a5-project');
 
-	// tiers:[] = [];
+	allowedTypes = ['image/png', 'image/jpeg', 'image/gif'];
 
   grid = signal<string[][]>([[]]);
 
-  // tier1Signal = signal<string[]>([]);
-
-  // tier2Signal = signal<string[]>([]);
-
-  // imagePreview = signal<string | ArrayBuffer | null>(null);
 
   constructor() {}
 
@@ -51,8 +46,14 @@ export class App {
     const input = event.target as HTMLInputElement;
 
     if (input.files && input.files[0]) {
-      const file = input.files[0];
+      const file:File = input.files[0];
       const reader = new FileReader();
+
+      if (!this.allowedTypes.includes(file.type)) {
+        input.value = ''; // Clear the invalid selection
+        return;
+      }
+
 
       // Set the preview variable once the file is read
       reader.onload = () => {
