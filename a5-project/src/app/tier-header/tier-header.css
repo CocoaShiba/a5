@@ -1,0 +1,26 @@
+.example-box {
+  padding: 8px 5px;
+  border-bottom: solid 1px #ccc;
+  color: rgba(0, 0, 0, 0.87);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  cursor: move;
+  background: white;
+  font-size: 14px;
+  font-family: sans-serif;
+}
+
+.input-box {
+    font-size: 30px;
+      width: 100%;
+  max-width: 500px;
+        height: 100%;
+  max-width: 500px;
+  text-align: center;
+  text-fit: shrink 50%;
+  border-color: rgba(233, 150, 122, 0);
+  background-color: bisque;
+}

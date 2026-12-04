@@ -205,7 +205,7 @@
             @if (idx > 0)
             {
               <div cdkDropList [cdkDropListData]="row" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
-              {{idx}}
+              <app-tier-header></app-tier-header>
               @for (image of row; track image)
               {
                 <app-tier-image [imagePreview]="image"></app-tier-image>

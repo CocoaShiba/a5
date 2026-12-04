@@ -3,12 +3,13 @@ import { RouterOutlet } from '@angular/router';
 import { CdkDrag, CdkDragDrop, CdkDropList, CdkDropListGroup, moveItemInArray, transferArrayItem, } from '@angular/cdk/drag-drop';
 
 import { TierImage } from '../app/tier-image/tier-image';
+import { TierHeader } from '../app/tier-header/tier-header';
 
 @Component({
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
-  imports: [RouterOutlet, CdkDropListGroup, CdkDropList, CdkDrag, TierImage],
+  imports: [RouterOutlet, CdkDropListGroup, CdkDropList, CdkDrag, TierImage, TierHeader],
 })
 export class App {
   protected readonly title = signal('a5-project');
