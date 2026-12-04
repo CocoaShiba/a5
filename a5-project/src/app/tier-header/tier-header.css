@@ -23,5 +23,6 @@
   text-fit: shrink 50%;
   border-color: rgba(29, 76, 230, 0);
   color: white;
-  background-color: #4f3a53
+  background-color: #4f3a53;
+  font-family: "Montserrat", Arial, sans-serif;
 }

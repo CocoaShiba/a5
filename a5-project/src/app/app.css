@@ -12,10 +12,20 @@
 
 .buttons {
     background-color: #9887c0;
+    width: 100%;
+    max-width: 150px;
+    margin-left: 0px;
+    height: 48px;
+    color:white;
+    font-weight: 500;
+    background-color: #4f3a53;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: "Montserrat", Arial, sans-serif;
 }
 
 input[type="file"] {
-  font-family: system-ui, sans-serif;
   color: #4b5563;
   background-color: #f9fafb;
   border: 1px solid #d1d5db;
@@ -23,6 +33,10 @@ input[type="file"] {
   padding: 6px;
   width: 100%;
   max-width: 350px;
+  margin-right: 20px;
+  margin-top: 80px;
+  font-family: "Montserrat", Arial, sans-serif;
+  
 }
 
 input[type="file"]::file-selector-button {
@@ -35,6 +49,7 @@ input[type="file"]::file-selector-button {
   font-weight: 500;
   cursor: pointer;
   transition: background-color 0.2s ease;
+  font-family: "Montserrat", Arial, sans-serif;
 }
 
 /* .example-box {
