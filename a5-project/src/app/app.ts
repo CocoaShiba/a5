@@ -15,7 +15,7 @@ export class App {
 
 	// tiers:[] = [];
 
-  grid = signal<string[][]>([]);
+  grid = signal<string[][]>([[]]);
 
   // tier1Signal = signal<string[]>([]);
 
@@ -42,7 +42,10 @@ export class App {
   ];
 
   onFileUpload(event: Event) {
-    this.addNewTier();
+    // if (this.grid.length === 0) {
+    //   this.addNewTier();
+    // }
+    
 
     const input = event.target as HTMLInputElement;
 
@@ -92,7 +95,6 @@ export class App {
   }
 
   addNewTier() {
-    console.log("HEE");
     this.grid.update(rows => [...rows, []]);
   }
 }

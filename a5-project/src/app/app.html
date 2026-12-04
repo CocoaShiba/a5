@@ -192,7 +192,6 @@
       <div class="text-center description-text-size">
         <!-- Hello! I'm: -->
         <p><h1>
-          <input type="file" accept="image/*" (change)="onFileUpload($event)">
 
           <!-- @if (imagePreview()) {
             <div>
@@ -203,17 +202,28 @@
         <div cdkDropListGroup class="board">
           @for (row of grid(); track row; let idx = $index)
           {
-            <div cdkDropList [cdkDropListData]="row" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+            @if (idx > 0)
+            {
+              <div cdkDropList [cdkDropListData]="row" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
               {{idx}}
-              @for (image of row; track image) {
-              
-              <app-tier-image [imagePreview]="image"></app-tier-image>
+              @for (image of row; track image)
+              {
+                <app-tier-image [imagePreview]="image"></app-tier-image>
                 <!-- <div class="example-box" cdkDrag>{{movie}}</div> -->
                 <!-- <img [src]="{{image.imagePreview()}}" class="example-box" cdkDrag alt="Uploaded preview" style="width: 100px; height: 100px; margin-top: 0px;" /> -->
 
               } 
             </div>
+            }
           }
+
+          <div cdkDropList [cdkDropListData]="grid()[0]" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+            @for (image of grid()[0]; track image)
+            {
+              <app-tier-image [imagePreview]="image"></app-tier-image>
+            } 
+          </div>
+          
         </div>
 
           <!-- <div cdkDropList [cdkDropListData]="tier2Signal()" #listTwo="cdkDropList" [cdkDropListConnectedTo]="[listOne]" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
@@ -224,7 +234,7 @@
 
             
           <!-- </div> -->
-
+          <input type="file" accept="image/*" (change)="onFileUpload($event)"> <button (click)="addNewTier()">Add New Tier</button>
         </h1>
       </div>
 
