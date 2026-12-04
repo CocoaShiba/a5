@@ -63,6 +63,7 @@ input[type="file"]::file-selector-button {
   border-radius: 10px;
   gap: 0px;
   overflow: hidden;
+  margin-top:2px;
 }
 
 /* #about-me-photo {
