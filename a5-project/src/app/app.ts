@@ -49,7 +49,7 @@ export class App {
         if (typeof reader.result === 'string') {
           //this.tier1.push(reader.result);
           this.tier1Signal.update(current => [...current, reader.result as string]);
-          console.log(reader.result as string);
+          // console.log(reader.result as string);
         }
         // this.tier1[this.tier1.length-1].imagePreview = reader.result;
         // for (var i = 0; i < this.tier1.length; i++)

@@ -218,7 +218,7 @@
             }
           </div>
 
-          <div cdkDropList cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
+          <div cdkDropList [cdkDropListData]="tier1Signal()" cdkDropListOrientation="horizontal" class="example-list" (cdkDropListDropped)="drop($event)">
             @for (image of tier1Signal(); track image) {
             <app-tier-image [imagePreview]="image"></app-tier-image>
               <!-- <div class="example-box" cdkDrag>{{movie}}</div> -->
