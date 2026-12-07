@@ -30,6 +30,7 @@ About 10 hours.
 I consulted two angular blogs while making this app, one for how to create a drag-and-drop component and another for how to upload files. In addition, Google Gemini was used to help write two functions for a signal of type <string[][]>. Specifically, these two functions were "addNewTier()" and deleteTier()" inside of the app.ts script.
 
 https://angular.dev/guide/drag-drop
+
 https://blog.angular-university.io/angular-file-upload/
 
 
