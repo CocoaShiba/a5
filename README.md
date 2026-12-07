@@ -61,7 +61,7 @@ No classmates or individuals were consulted.
 
 **Font:** My app uses the font "Montserrat" for all buttons and text boxes.
 
-**Other CSS property:** My app uses font weight to embolden text, border radius to cut squares into smoother shapes, and cursor specifications to change the user's cursor (such as showing the move symbol when hovering over a tier list image).
+**Other CSS property:** My app uses font weight to embolden text, border radius to cut squares into rounder shapes, and cursor specifications to change the user's cursor (such as showing the move symbol when hovering over a tier list image).
 
 
 
@@ -70,13 +70,13 @@ In a couple of sentences each, describe your app's ...
 
 8. re-usable components.
 
-The two re-used components were "tier-image" and "tier-header". The tier image component is the square image that appears whenever the user uploads a file, and contains a string that represents the image the user uploaded. The tier header component is the purple box that appears at the start of every tier, and contains a string that the user can click and type into to create a header for that tier (such as "A" or "C" tier).
+The two re-used components were "tier-image" and "tier-header". The tier image component is the square image that appears whenever the user uploads a file, and contains a string that represents the image the user uploaded. The tier header component is the purple box that appears at the start of every tier, and contains a string that the user can click and type into to create a title for that tier (such as "A" or "C" tier).
 
 
 
 9. pages.
 
-There is only one page for this app. The one page contains the tierlist and two buttons, one for uploading files and another for adding new rows. Every tier also has an 'X' button next to it to delete the tier and its content.
+There is only one page for this app. The page contains a title, the tier list, and two buttons, one for uploading files and another for adding new rows. Every tier also has an 'X' button next to it to delete the tier and its content.
 
 
 
@@ -89,14 +89,14 @@ The user is able to click and drag uploaded images to place them into tiers of t
 ### Part 3: Advanced feature
 11. What advanced feature did your app implement? In **about a paragraph**, describe the feature, making sure to justify how it meaningfully impacts the user experience.
 
-I used a native device resource, specifically the ability for the user to upload images off of their own device. I wanted this tierlist maker to be completely customizable instead of being reserved for one specific game or media, so in order to make it as general as possible, the user can upload their own images to make a tierlist of whatever they choose. This also allows the user to make their tierlist as big as they would like, as there is no limit to how many images a user can upload.
+I used a native device resource, specifically the ability for the user to upload images off of their own device. I wanted this tier list maker to be completely customizable instead of being reserved for one specific game or media, so in order to make it as general as possible, the user can upload their own images to make a tier list of whatever they choose. This also allows the user to make their tier list as big as they would like, as there is no limit to how many images a user can upload.
 
 
 
 ### Part 4: Design & accessibility
 12. In about a paragraph, describe the design or accessibility principle that your app demonstrates, making sure to justify both **WHY that principle mattered** to prioritize for your app specifically, and HOW that principle is demonstrated in your app's functionality.
 
-My app is designed to be responsive. If the user shrinks the window down, every tier will perfectly wrap to fit the newly shrunken space instead of being cut off screen. In addition, all buttons on the screen will fit inside the page and stack on top of each other if necessary. Having a responsive design for this app was important to me as it was necessary to allow the user to upload as many images as they wanted. Even with an extremely large monitor, there is only so much space a single tier has, and if a user wanted to create a tierlist with over 100 images, they would eventually go off screen at some point.
+My app is designed to be responsive. If the user shrinks the window down, every tier will perfectly wrap to fit the newly shrunken space instead of being cut off screen. In addition, all buttons on the screen will fit inside the page and stack on top of each other if necessary. Having a responsive design for this app was important to me as it was necessary to allow the user to upload as many images as they wanted. Even with an extremely large monitor, there is only so much space a single tier contains, and if a user wanted to create a tierlist with over 100 images, they would eventually go off screen at some point.
 
 
 
