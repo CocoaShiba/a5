@@ -4,9 +4,35 @@
     box-sizing: border-box;
 }
 
+.tier-bar {
+    max-width: 100%;
+    border: solid 0px #fafafa;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    background: #2d2b30;
+    border-radius: 10px;
+
+    overflow: hidden;
+    margin-top:3px;
+}
+
+.untiered-bar {
+    max-width: 100%;
+    border: solid 0px #fafafa;
+    min-height: 100px;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    background: #2d2b30;
+    border-radius: 10px;
+
+    overflow: hidden;
+    margin-top:32px;
+}
+
 .input-box {
     font-size: 20px;
-
 
     height: 100%;
     field-sizing: content;
@@ -18,7 +44,7 @@
     background-color: #ffffff;
     font-weight: 770;
     font-family: "Montserrat", Arial, sans-serif;
-    margin-bottom:50px;
+    margin-bottom: 50px;
     padding-left: 15px;
     padding-right: 15px;
     color:#4f3a53
@@ -28,7 +54,6 @@
     color: #4f3a53;
     opacity: 0.5;
 }
-
 
 .buttons {
     background-color: #9887c0;
@@ -52,7 +77,6 @@
     min-width: 50px;
     height: 48px;
     color:white;
-    font-weight: 500;
     background-color: #4f3a53;
     border: 1px solid #d1d5db;
     border-radius: 6px;
@@ -86,39 +110,6 @@ input[type="file"]::file-selector-button {
     cursor: pointer;
     transition: background-color 0.2s ease;
     font-family: "Montserrat", Arial, sans-serif;
-}
-
-.tier-bar {
-    max-width: 100%;
-
-    border: solid 0px #fafafa;
-
-    align-items: center;
-    display: flex;
-    flex-wrap: wrap;
-
-    background: #2d2b30;
-    border-radius: 10px;
-    gap: 0px;
-    overflow: hidden;
-    margin-top:3px;
-}
-
-.untiered-bar {
-    max-width: 100%;
-
-    border: solid 0px #fafafa;
-    min-height: 100px;
-
-    align-items: center;
-    display: flex;
-    flex-wrap: wrap;
-
-    background: #2d2b30;
-    border-radius: 10px;
-    gap: 0px;
-    overflow: hidden;
-    margin-top:32px;
 }
 
 main {

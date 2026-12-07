@@ -1,10 +1,10 @@
 .tier-header-box {
-  padding-right:3px;
-  border-bottom: solid 1px #ccc;
+  padding-right: 3px;
+  /* border-bottom: solid 0px #ccc; */
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
+  /* flex-direction: row; */
+  /* align-items: center; */
+  /* justify-content: space-between; */
   box-sizing: border-box;
   cursor: move;
   background: rgb(255, 255, 255);
@@ -15,14 +15,13 @@
 .input-box {
   font-size: 30px;
   width: 100%;
-  max-width: 500px;
   height: 100%;
-  max-width: 500px;
   text-align: center;
   text-fit: shrink 50%;
   border-color: rgba(33, 163, 0, 0);
   color: white;
   background-color: #4f3a53;
+
   font-weight: 600;
   font-family: "Montserrat", Arial, sans-serif;
 }
