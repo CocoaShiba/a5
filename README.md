@@ -57,9 +57,11 @@ No classmates or individuals were consulted.
 ### Part 1: Styling
 7. In a couple of sentences, describe what **styling** you applied to your app to differentiate it from your framework's default components. Make sure to point out your colors, font, and other CSS property.
 
-Colors: My app uses a white, gray, and purple color scheme. White is used to outline the entire tier list, gray is used for containers, and purple is used for clickable buttons and text boxes.
-Font: My app uses the font "Montserrat" for all buttons and text boxes.
-Other CSS property: My app uses font weight to embolden text, border radius to cut squares into smoother shapes, and cursor specifications to change the user's cursor (such as showing the move symbol when hovering over a tier list image).
+**Colors:** My app uses a white, gray, and purple color scheme. White is used to outline the entire tier list, gray is used for containers, and purple is used for clickable buttons and text boxes.
+
+**Font:** My app uses the font "Montserrat" for all buttons and text boxes.
+
+**Other CSS property:** My app uses font weight to embolden text, border radius to cut squares into smoother shapes, and cursor specifications to change the user's cursor (such as showing the move symbol when hovering over a tier list image).
 
 
 
