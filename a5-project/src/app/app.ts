@@ -16,71 +16,34 @@ export class App {
 
 	allowedTypes = ['image/png', 'image/jpeg', 'image/jpg', 'image/gif'];
 
-  grid = signal<string[][]>([[]]);
-
+  tiers = signal<string[][]>([[]]);
 
   constructor() {}
 
-  movies = [
-    'E',
-    'a',
-    'b',
-    'c',
-    'n',
-  ];
-
-  movies2 = [
-    'E',
-    'a',
-    'b',
-    'c',
-    'n',
-  ];
-
   onFileUpload(event: Event) {
-    // if (this.grid.length === 0) {
-    //   this.addNewTier();
-    // }
-    
-
     const input = event.target as HTMLInputElement;
 
     if (input.files && input.files[0]) {
       const file:File = input.files[0];
       const reader = new FileReader();
 
-      if (!this.allowedTypes.includes(file.type)) {
-        input.value = ''; // Clear the invalid selection
+      if (!this.allowedTypes.includes(file.type)) { //Make sure that the uploaded file is an image or gif
+        input.value = ''; //Clear the invalid selection
         return;
       }
 
-
-      // Set the preview variable once the file is read
       reader.onload = () => {
         if (typeof reader.result === 'string') {
-          //this.tier1.push(reader.result);
-          // this.tier1Signal.update(current => [...current, reader.result as string]);
-          
-          this.grid.update((rows) =>
+          this.tiers.update((rows) =>
             rows.map((row, index) => 
               index === 0 ? [...row, reader.result as string] : row
             )
           );
-  
-          // console.log(reader.result as string);
         }
-        // this.tier1[this.tier1.length-1].imagePreview = reader.result;
-        // for (var i = 0; i < this.tier1.length; i++)
-        // {
-        //   console.log(this.tier1[i].imagePreview);
-        // }
-        //this.imagePreview.set(reader.result);
       };
 
-      // Convert the file to a Base64 Data URL
       reader.readAsDataURL(file);
     }
-  
   }
 
   drop(event: CdkDragDrop<string[]>) {
@@ -97,10 +60,10 @@ export class App {
   }
 
   addNewTier() {
-    this.grid.update(rows => [...rows, []]);
+    this.tiers.update(rows => [...rows, []]);
   }
 
-  deleteRow(rowIndex: number): void {
-    this.grid.update((rows) => rows.filter((_, index) => index !== rowIndex));
+  deleteTier(rowIndex: number): void {
+    this.tiers.update((rows) => rows.filter((_, index) => index !== rowIndex));
   }
 }

@@ -9,7 +9,7 @@ import { CdkDrag, CdkDragDrop, CdkDropList, CdkDropListGroup, moveItemInArray, t
   imports: [CdkDropListGroup, CdkDropList, CdkDrag],
 })
 export class TierHeader implements OnInit{
-  @Input() name: string = 'Guest';
+  @Input() name: string = 'A';
 
   constructor() {
   }

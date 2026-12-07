@@ -1,62 +1,58 @@
 <main>
 
-  <div class="shadow-wrapper">
-    <div class="about-me-box">
+  <div class="white-box">
 
-      <div class="text-center description-text-size">
-        <!-- Hello! I'm: -->
-        <p><h1>
+    <div class="text-center description-text-size">
 
-          <!-- @if (imagePreview()) {
-            <div>
-              <img [src]="imagePreview()" class="example-box" cdkDrag alt="Uploaded preview" style="max-width: 300px; margin-top: 0px;" />
-            </div>
-          } -->
-
-
-        <div cdkDropListGroup class="board">
-          @for (row of grid(); track row; let idx = $index)
+      <p><h1>
+        <input type="text" class="input-box" placeholder="My Tierlist">
+      <div cdkDropListGroup class="board">
+        
+        @for (row of tiers(); track row; let idx = $index)
+        {
+          @if (idx > 0)
           {
-            @if (idx > 0)
-            {
-              <table style="width: 100%; border-collapse: collapse;">
-                <colgroup>
-                  <col style="width: 95%;">
-                  <col style="width: 5%;">
-                </colgroup>
-                <tr>
-                  <th>              
-                    <div cdkDropList [cdkDropListData]="row" cdkDropListAutoScrollDisabled cdkDropListOrientation="mixed" class="tier-bar" (cdkDropListDropped)="drop($event)">
-                    <app-tier-header></app-tier-header>
-                    @for (image of row; track image)
-                    {
-                      <app-tier-image [imagePreview]="image"></app-tier-image>
-                    }
-                    </div>
-                  </th>
-                  <th><button (click)="deleteRow(idx)" class="deleteButtons">X</button></th>
-                </tr>
-              </table>
-            }
+            <table style="width: 100%; border-collapse: collapse;">
+              <colgroup>
+                <col style="width: 95%;">
+                <col style="width: 5%;">
+              </colgroup>
+              <tr>
+                <th>              
+                  <div cdkDropList [cdkDropListData]="row" cdkDropListAutoScrollDisabled cdkDropListOrientation="mixed" class="tier-bar" (cdkDropListDropped)="drop($event)">
+                  <app-tier-header></app-tier-header>
+
+                  <!-- For every image in a tier, add a new tier-image component -->
+                  @for (image of row; track image) 
+                  {
+                    <app-tier-image [imagePreview]="image"></app-tier-image>
+                  }
+                  </div>
+                </th>
+                <th><button (click)="deleteTier(idx)" class="deleteButtons">X</button></th>
+              </tr>
+            </table>
           }
+        }
 
-          <div cdkDropList [cdkDropListData]="grid()[0]" cdkDropListAutoScrollDisabled cdkDropListOrientation="mixed" class="untiered-bar" (cdkDropListDropped)="drop($event)">
-            @for (image of grid()[0]; track image)
-            {
-              <app-tier-image [imagePreview]="image"></app-tier-image>
-            } 
-          </div>
-          
+        <!-- the tiers 2D array always has an array at index 0, which corresponds to the "untiered" bar where newly uploaded images go -->
+        <div cdkDropList [cdkDropListData]="tiers()[0]" cdkDropListAutoScrollDisabled cdkDropListOrientation="mixed" class="untiered-bar" (cdkDropListDropped)="drop($event)">
+          @for (image of tiers()[0]; track image)
+          {
+            <app-tier-image [imagePreview]="image"></app-tier-image>
+          } 
         </div>
-
-          <input type="file" accept="image/*" class="buttons" (change)="onFileUpload($event)">
-          <button (click)="addNewTier()" class="buttons">Add New Tier</button>
-
-        </h1>
+        
       </div>
 
+        <input type="file" accept="image/*" class="buttons" (change)="onFileUpload($event)">
+        <button (click)="addNewTier()" class="buttons">Add New Tier</button>
+
+      </h1>
     </div>
+
   </div>
+
 
 </main>
     

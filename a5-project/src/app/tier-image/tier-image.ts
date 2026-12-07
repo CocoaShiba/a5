@@ -9,7 +9,7 @@ import { CdkDrag, CdkDragDrop, CdkDropList, CdkDropListGroup, moveItemInArray, t
   imports: [CdkDropListGroup, CdkDropList, CdkDrag],
 })
 export class TierImage implements OnInit{
-  @Input() imagePreview:string = "a222";
+  @Input() imagePreview:string = "a";
 
   constructor() {
   }
